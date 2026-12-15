@@ -1,7 +1,7 @@
 <a href="https://www.seifelzeiny.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" width="100%" alt="Seif ElZeiny, front-end developer. I build fast, polished websites and web apps for startups, from design file to launch. Open to new work." />
+    <img src="assets/header-light.svg" width="100%" alt="Seif ElZeiny, front-end developer. Open to new work, freelance or full-time." />
   </picture>
 </a>
 
