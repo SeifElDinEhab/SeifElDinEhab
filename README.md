@@ -16,4 +16,4 @@ Most of my client work is built in Framer, so it isn't on GitHub. You'll find it
 
 **Stack:** TypeScript · JavaScript · React · Next.js · Tailwind CSS · Motion · Framer
 
-**Contact:** [hi@seifelzeiny.com](mailto:hi@seifelzeiny.com) · [LinkedIn](https://www.linkedin.com/in/seif-eldin/)
+**Contact:** [contact@seifelzeiny.com](mailto:contact@seifelzeiny.com) · [LinkedIn](https://www.linkedin.com/in/seif-eldin/)
