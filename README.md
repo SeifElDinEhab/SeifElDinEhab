@@ -15,6 +15,8 @@
 
 I care about the details that make a site feel good to use: pages that load before you notice, interactions that respond the way you expect, and motion that helps a product make sense. Most of my work is marketing sites and front ends for startups, built in React, Next.js and Framer.
 
+<br />
+
 ### Selected work
 
 <a href="https://www.seifelzeiny.com">
