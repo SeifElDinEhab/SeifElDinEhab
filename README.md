@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-<p align="center">
+<p align="left">
   <a href="https://www.seifelzeiny.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><img src="assets/btn-portfolio-light.svg" alt="seifelzeiny.com" /></picture></a>
   <a href="https://www.linkedin.com/in/seif-eldin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" /></picture></a>
   <a href="mailto:hi@seifelzeiny.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" alt="hi@seifelzeiny.com" /></picture></a>
